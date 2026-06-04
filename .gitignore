@@ -1,0 +1,34 @@
+@"
+__pycache__/
+*.pyc
+
+# Environnements Python
+venv/
+env/
+StereoSpike/
+*.egg-info/
+
+# Données lourdes
+datasets/
+data/
+*.hdf5
+*.h5
+*.npz
+*.npy
+
+# Checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Logs et sorties
+logs/
+figures/
+figures_*/
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Encoding UTF8 .gitignore
